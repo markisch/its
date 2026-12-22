@@ -336,7 +336,7 @@
        (TERPRI)
        (MAPC (FUNCTION (LAMBDA (Y) (PRINC Y) (TYO 32.))) X)
        ;;; 32. A SPACE
-       (REQUEST)) 
+       ((LAMBDA (ANS) (COND ((ATOM ANS) ANS) ((CAR ANS)))) (REQUEST)))
 
 (INITMUSIC) 
 
