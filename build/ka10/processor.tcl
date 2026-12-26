@@ -120,6 +120,25 @@ midas "klh; ts digiw" "klh; clock" {
     respond "=" "1\r"
 }
 
+# SPIRO, draw spirograph curves on the Knight TV.
+midas "klh; ts spiro" "klh; spiro" {
+    respond "Color hacking?" "NO\r"
+}
+make_link "sys3; ts spiro" "klh; ts spiro"
+
+# CSPIRO, the same for the Color TV of the Logo Group.
+midas "klh; ts cspiro" "klh; spiro" {
+    respond "Color hacking?" "YES\r"
+}
+make_link "sys1; ts cspiro" "klh; ts cspiro"
+# Accept any terminal, not only the two that were near the Color TV.
+purify cspiro "klh; ts cspiro" {
+    respond "*" "logotv/"
+    respond "0" "-1\r"
+    respond "\n" "\033y"
+    respond " " "klh; ts cspiro\r"
+}
+
 # XD, view XGP files on TV.
 midas "sys3;ts xd" "sysen2;xd"
 

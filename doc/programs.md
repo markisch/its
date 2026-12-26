@@ -327,6 +327,7 @@
 - SPCWAR, Spacewar game.
 - SPEEDY, instruction timing test.
 - SPELL/ESPELL, spell checker.
+- SPIRO/CSPIRO, draw spirograph curves on the Knight TV or the Color TV.
 - SPROUTS, topological game invented by Conway.
 - SRCCOM, compares/merges source files, and compares binary files.
 - SRDATE, set reference date on a file.
