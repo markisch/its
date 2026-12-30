@@ -35,6 +35,7 @@ at -u mty line=6,10015 speed=9600
 set ten11 enabled
 at -u ten11 line=0,10011
 at -u ten11 line=1,10021
+at -u ten11 line=4,10014
 set auxcpu enabled
 at auxcpu 10006
 set imp enabled
