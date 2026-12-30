@@ -86,7 +86,8 @@ As far as we know there were several LISP LOGO versions:
 - BWLOGO - LISP LOGO with black and white graphics.
 
 LISP LOGO had available several packages of special functions:
-- TV TURTLE - LISP LOGO package provides Knight TV system Logo Graphics.
+- TV TURTLE - LISP LOGO package provides Knight TV system Logo Graphics, or Rebel Color TV
+  Logo Graphics.
 - DISPLAY TURTLE - LISP LOGO package provides 340 / GT40 display Logo Graphics.
 - GERMLAND - some kind of display turtle for character displays without graphics capabilities.
 - MUSIC BOX - the package provides Logo music capabilities.
@@ -102,6 +103,8 @@ If you start from a TV console, LLOGO will ask "DO YOU WANT TO USE THE TV TURTLE
 In other cases, LLOGO will ask the question without the "TV" part and then it'll use
 the Lisp display slave. The Lisp display slave has the option to use the PDP-6 or PDP-10
 driving the 340 display, or to use the GT40. We don't have GT40 display slave in place yet.
+In addition, LLOGO will ask you to use the "COLOR TV TURTLE" (if there is a 10-11
+interface). It requires an external emulator.
 
 To switch back and forth between LOGO and LISP top level loops type `LISP` from LOGO
 prompt and `(LOGO)` from MACLSIP prompt respectively.
