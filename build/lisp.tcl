@@ -447,6 +447,13 @@ complr_load {"ioc" "define"} {"define"}
 complr_load {"ioc" "define"} \
     {"error" "parser" "primit" "print" "reader" "setup" "unedit" "music"
      "turtle" "tvrtle"}
+# color turtle: TVRTLE again, with the color switch set.
+complr_action {
+    respond "*" "(setq color t)"
+    respond_load "(load 'ioc)"
+    respond_load "(load 'define)"
+    expect_load
+} {"ctvrtl_tvrtle"}
 respond "*" ":lisp loader\r"
 respond "?" "Y\r"
 respond "?" "LLOGO\r"
